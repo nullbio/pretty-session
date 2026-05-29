@@ -34,10 +34,14 @@ Why? To quickly review progress, debug a run, or catch what happened at a glance
 
 ## 🚀 Quick Start
 
-1. Install the CLI globally:
+1. Install the CLI globally from a local checkout:
 
    ```sh
-   npm install -g pretty-session
+   git clone https://github.com/nullbio/pretty-session.git
+   cd pretty-session
+   pnpm install
+   pnpm build
+   npm install -g .
    # now you can use "pts" or "pretty-session" in your terminal
    ```
 
